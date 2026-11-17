@@ -30,7 +30,7 @@ if ~exist('bOverwrite', 'var') || isempty(bOverwrite)
 end
 
 % Check for target
-if ~bOverwrite && exist(sTarget, 'file')
+if ~bOverwrite && isfile(sTarget)
     error('File already exists. Use bOverwrite or change target')
 end
 
